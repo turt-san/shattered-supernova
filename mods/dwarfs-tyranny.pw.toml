@@ -1,0 +1,13 @@
+name = "Dwarf's Tyranny"
+filename = "dwarfs_tyranny-1.0.8f-forge-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c4f5095c28434cfc62d643b802a544c9651ba296"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9553070
+project-id = 1733245

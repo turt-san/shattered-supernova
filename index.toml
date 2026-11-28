@@ -429,6 +429,11 @@ hash = "7e79a9d41a0cd889772c43761477a2eeed88c2598c149dd8bc21130b16d699e4"
 metafile = true
 
 [[files]]
+file = "mods/dwarfs-tyranny.pw.toml"
+hash = "a9ede1ba408c44b4e4b09f6a12165e3ab01888243c2c3f60eec62950ce98121d"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "b67251b53eb4685d349bda68fde30b021e99900fe4d445e6c0f3e9fa0a908580"
 metafile = true
