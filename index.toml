@@ -1399,11 +1399,6 @@ hash = "1dd313f6077da9c867705018ecb403bd3f5313c18f943ec11ec45d879c212a12"
 metafile = true
 
 [[files]]
-file = "mods/toms-performant-storage.pw.toml"
-hash = "c5bad0c8e97d5b6dd954f23b4a945993bb91036ddee68b33b4601dd5ae343611"
-metafile = true
-
-[[files]]
 file = "mods/toms-storage.pw.toml"
 hash = "131c818cca79586fdca0535062a63581e7c438efd108be4403ab8faea92e6368"
 metafile = true
