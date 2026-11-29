@@ -6,7 +6,7 @@ if [[ -z "$1" ]]; then
 fi
 
 case "$1" in
-    f)
+    *f*)
         platform="curseforge"
         ;;
     *)
@@ -18,6 +18,8 @@ if [[ -z "$2" ]]; then
     echo "Please provide a mod name/slug/url to download from"
     exit 1
 fi
+
 packwiz "$platform" add "$2"
+./fancyprint.sh "$1" "$2" | wl-copy
 res=$()
 echo "$res"
