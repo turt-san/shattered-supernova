@@ -759,11 +759,6 @@ hash = "108528c389856e4e63c1c9222ce50f8b7a92d990533c43fd60633a2c4088d5db"
 metafile = true
 
 [[files]]
-file = "mods/inventory-sorter.pw.toml"
-hash = "c216286aa8b60e543bd2b7c99185e83e44610da843dc97c8700b526e52c8e9dc"
-metafile = true
-
-[[files]]
 file = "mods/irons-lib.pw.toml"
 hash = "409086d6a166d0b9a04f96b72fae99d234182705144ead31cd591e827270fd6e"
 metafile = true
