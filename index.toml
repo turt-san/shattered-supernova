@@ -827,11 +827,6 @@ hash = "8ebcb9361b437fd4ce92e82a994df3a99a4c5238ca2428077046afad14818e74"
 metafile = true
 
 [[files]]
-file = "mods/knights-and-heraldry.pw.toml"
-hash = "53cd8d3ecdc4d5b2154455a513762a59773388f767911018cf95682b8f30fb5e"
-metafile = true
-
-[[files]]
 file = "mods/konkrete.pw.toml"
 hash = "daa5d56e1492be3f00e0c4d31af94391951433c6cc8d7cd6345a50d747c64b36"
 metafile = true
@@ -1329,11 +1324,6 @@ metafile = true
 [[files]]
 file = "mods/spell-descriptions-iss.pw.toml"
 hash = "5172c2a6ee9365a5484c846ca6b588a6f48a1e7fb6228924cc5bdd0caeda5f90"
-metafile = true
-
-[[files]]
-file = "mods/stoneycore.pw.toml"
-hash = "472c3231e4a1afefd659ae2b37f45a690cb00acd192e4c30e16ac13fdc51e87e"
 metafile = true
 
 [[files]]
