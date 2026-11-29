@@ -1,0 +1,13 @@
+name = "Tax Free Levels"
+filename = "TaxFreeLevels-1.4.26-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jCBrrLTs/versions/Djmky8oI/TaxFreeLevels-1.4.26-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "bb435f03b4efae92c74938ee031cb2fbf483b346cb8d5598cd0006be93a422c6401aeead696d9e6fffbcfe5cdf5a387e278be0a4a3831764a8175a40c22a751a"
+
+[update]
+[update.modrinth]
+mod-id = "jCBrrLTs"
+version = "Djmky8oI"
