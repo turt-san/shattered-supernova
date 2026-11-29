@@ -18,6 +18,9 @@ Goes into the instance launch options
 
 An example of how to add an optional mod
 
+# Optional
+Add this to a mods `.pw.toml`
+Example:
 ```toml
 [option]
 optional = true
@@ -25,8 +28,9 @@ default = false
 description = "Adds shader support (disable on weaker PCs)"
 ```
 
-Adding mods
+Servers don't give you the option to pick interactively, you have to edit the `packwiz.json` manually
 
+# Adding mods
 Search with spaces (use quotes):
 ```bash
 packwiz modrinth add "Sophisticated Backpacks"

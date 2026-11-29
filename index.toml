@@ -255,7 +255,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "96204145e12506e0625d8b9bfa05aad54e9a62fd511bae39f0d57fcb5e39f4cc"
+hash = "e3dd03e7fec88831974857e2cdded54dd5c5bdcaa3f6d6248c2800e82db4dd41"
 metafile = true
 
 [[files]]
@@ -681,6 +681,11 @@ metafile = true
 [[files]]
 file = "mods/hunter-villager-trader.pw.toml"
 hash = "48cce2f11ba084a89c2c9a03fe1959f7ffa04db7aef6ebddcf436ff4b96876b7"
+metafile = true
+
+[[files]]
+file = "mods/ibe-editor.pw.toml"
+hash = "05a10274ade417bbb89969e8d7deb35b1551a986a16f270c429a41f20256cef6"
 metafile = true
 
 [[files]]
@@ -1371,6 +1376,11 @@ metafile = true
 [[files]]
 file = "mods/tameable-golems.pw.toml"
 hash = "30cb0dc692333159acbaa30187f16c87353d8b8b77dd07e27f5b6ba923b6a33e"
+metafile = true
+
+[[files]]
+file = "mods/tax-free-levels.pw.toml"
+hash = "b523266bfef58fa7254b9598d9b93d19388fc27c9a94de15d4eb523b29afcb6a"
 metafile = true
 
 [[files]]
