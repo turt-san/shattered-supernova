@@ -11,6 +11,14 @@ hash = "bf8a430603f9993fa1f3081f0b89328629550e2ec882361ae4c89dfdde39b965"
 preserve = true
 
 [[files]]
+file = "config/openloader/data/data/curios/curios/entities/player.json"
+hash = "1bfbac44013e6ad94e0679e59efb598e949476404d9abf361770af314d849372"
+
+[[files]]
+file = "config/openloader/data/pack.mcmeta"
+hash = "199e8c8b85fd1064b97bcda79d18dbc627c59038c62b76acaf2fc541be6f10fc"
+
+[[files]]
 file = "config/takesapillage-common.toml"
 hash = "125922450693e51fbb9957c996aa58c7c86af34b2be9b3f7762c80309b2de724"
 preserve = true
@@ -1031,6 +1039,11 @@ metafile = true
 [[files]]
 file = "mods/omnipotent-card.pw.toml"
 hash = "079fc3134977b09fde3d255608607222e16e99f79e0003bb1564dd2591d4dc8c"
+metafile = true
+
+[[files]]
+file = "mods/open-loader.pw.toml"
+hash = "6bbb14bde3a05517dc0435b45500f4178ef0d25c5012478690cd90c9afe098ae"
 metafile = true
 
 [[files]]
