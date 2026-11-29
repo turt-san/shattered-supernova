@@ -11,11 +11,11 @@ hash = "bf8a430603f9993fa1f3081f0b89328629550e2ec882361ae4c89dfdde39b965"
 preserve = true
 
 [[files]]
-file = "config/openloader/data/data/curios/curios/entities/player.json"
+file = "config/openloader/data/CuriosAndLemonFix/data/curios/curios/entities/player.json"
 hash = "1bfbac44013e6ad94e0679e59efb598e949476404d9abf361770af314d849372"
 
 [[files]]
-file = "config/openloader/data/pack.mcmeta"
+file = "config/openloader/data/CuriosAndLemonFix/pack.mcmeta"
 hash = "199e8c8b85fd1064b97bcda79d18dbc627c59038c62b76acaf2fc541be6f10fc"
 
 [[files]]
