@@ -29,11 +29,6 @@ hash = "301b748ba3ac189f8a65333017d2551124c3a0a6ecd8c2fb6ead0b6498256b5d"
 metafile = true
 
 [[files]]
-file = "mods/accessories.pw.toml"
-hash = "9c8e079a098d32149ef8469d6f8ed47b182969490b171099d37ed80407a27720"
-metafile = true
-
-[[files]]
 file = "mods/advanced-mining-dimension.pw.toml"
 hash = "8da97b2fa0c06a23f2a582bcebcdd7ae837ec6739f128f5c7e931d4097eec9a3"
 metafile = true
