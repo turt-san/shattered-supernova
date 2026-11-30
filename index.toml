@@ -15,50 +15,6 @@ file = "config/openloader/data/CuriosAndLemonFix/data/curios/curios/entities/pla
 hash = "1bfbac44013e6ad94e0679e59efb598e949476404d9abf361770af314d849372"
 
 [[files]]
-file = "config/openloader/data/CuriosAndLemonFix/data/curios/curios/slots/back.json"
-hash = "c04dccdbec1f26191824507db5ea53ea455b9388387c1de6eb6bdf889f0c80da"
-
-[[files]]
-file = "config/openloader/data/CuriosAndLemonFix/data/curios/curios/slots/belt.json"
-hash = "05f683b95876d810ad9083fc024bc373ff7ff90f8cc3656c884825a638664d02"
-
-[[files]]
-file = "config/openloader/data/CuriosAndLemonFix/data/curios/curios/slots/body.json"
-hash = "a64c523f60ab4d8a388b9326612d0fecb9239111069ad721064b891daf90caa4"
-
-[[files]]
-file = "config/openloader/data/CuriosAndLemonFix/data/curios/curios/slots/bracelet.json"
-hash = "ef666aa0e5af58bd9f99dbcc66f5bc01d540c4fb80db55dabb80b8166e04e86c"
-
-[[files]]
-file = "config/openloader/data/CuriosAndLemonFix/data/curios/curios/slots/charm.json"
-hash = "c28514d439ae78deeff39aaba94a012208591d9ff543e6d035c44c25867e38c5"
-
-[[files]]
-file = "config/openloader/data/CuriosAndLemonFix/data/curios/curios/slots/feet.json"
-hash = "4acaf90b1d4bce016ca2739cc9052157d537be84a1f2f0f9931cbadbcc552e59"
-
-[[files]]
-file = "config/openloader/data/CuriosAndLemonFix/data/curios/curios/slots/hands.json"
-hash = "3068c3c8faf7fc5c8f444c633916248565a161732541c617d694ff5de72d9ca0"
-
-[[files]]
-file = "config/openloader/data/CuriosAndLemonFix/data/curios/curios/slots/head.json"
-hash = "c174bcdcfe17c790d51637f383057e96b8c428f671044da01792a3fb5d5a6be8"
-
-[[files]]
-file = "config/openloader/data/CuriosAndLemonFix/data/curios/curios/slots/necklace.json"
-hash = "c80283bd86e0d791681d93ef12b5b38e2ae9d9ecd43feb57910a52b13a67a556"
-
-[[files]]
-file = "config/openloader/data/CuriosAndLemonFix/data/curios/curios/slots/ring.json"
-hash = "cbf76ead5559cc9da33d807f979b355e3353da309770dd8db5036e710c80c6cb"
-
-[[files]]
-file = "config/openloader/data/CuriosAndLemonFix/data/curios/curios/slots/spellbook.json"
-hash = "96c8ec2f672cdb465bb99394f70778e252502b43042e3e26825125d493541478"
-
-[[files]]
 file = "config/openloader/data/CuriosAndLemonFix/pack.mcmeta"
 hash = "199e8c8b85fd1064b97bcda79d18dbc627c59038c62b76acaf2fc541be6f10fc"
 
