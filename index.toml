@@ -11,6 +11,17 @@ hash = "bf8a430603f9993fa1f3081f0b89328629550e2ec882361ae4c89dfdde39b965"
 preserve = true
 
 [[files]]
+<<<<<<< HEAD
+=======
+file = "config/openloader/data/CuriosAndLemonFix/data/curios/curios/entities/player.json"
+hash = "1bfbac44013e6ad94e0679e59efb598e949476404d9abf361770af314d849372"
+
+[[files]]
+file = "config/openloader/data/CuriosAndLemonFix/pack.mcmeta"
+hash = "199e8c8b85fd1064b97bcda79d18dbc627c59038c62b76acaf2fc541be6f10fc"
+
+[[files]]
+>>>>>>> refs/remotes/origin/main
 file = "config/takesapillage-common.toml"
 hash = "125922450693e51fbb9957c996aa58c7c86af34b2be9b3f7762c80309b2de724"
 preserve = true

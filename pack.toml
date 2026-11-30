@@ -6,7 +6,11 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
+<<<<<<< HEAD
 hash = "f88b7d148b3eb29107597fbb6f708a5936742d6327f14587268467232f2dfe0f"
+=======
+hash = "497f9ab9c2a55f9bc17aa0f6cd198840c8fcdcbbbe48ea1e79b8992360e9d607"
+>>>>>>> refs/remotes/origin/main
 
 [versions]
 forge = "47.4.29"
