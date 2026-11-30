@@ -1,0 +1,13 @@
+
+[artifact_slots]
+	#Artifact slot count when Onecell is not installed.
+	#Range: 0 ~ 64
+	baseArtifactSlots = 5
+	#Artifact slot count added by this mod when Onecell is installed.
+	#Range: 0 ~ 64
+	baseArtifactSlotsWithOnecell = 0
+	hideOtherCuriosSlots = false
+	forceAllCuriosIntoArtifact = false
+	blacklistItems = []
+	whitelistItems = []
+

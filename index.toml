@@ -5,6 +5,10 @@ file = "config/connectivity.json"
 hash = "6a9b1f7858c7ef71f9797a0b95844f41bd2deeaf4e17285c5288d49002b1c144"
 
 [[files]]
+file = "config/lemon-artifact-common.toml"
+hash = "3e0e0f04406b1fbcea4213c008a2e32e8819f52a284f95ae9d07c7a0aa479e00"
+
+[[files]]
 file = "config/millager.json"
 hash = "bf8a430603f9993fa1f3081f0b89328629550e2ec882361ae4c89dfdde39b965"
 
